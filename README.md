@@ -28,10 +28,6 @@ Este proyecto organiza en un solo espacio los aprendizajes y actividades del 2.�
 
 La página incluye filtros para explorar todos los contenidos, los módulos técnicos, las conferencias y talleres, o la reflexión personal.
 
-##  Cómo abrirlo
-
-Abre [`Linea de tiempo`]([[Linea%20de%20tiempo/index.html](https://weildor.github.io/Congreso/Linea%20de%20tiempo/)](https://weildor.github.io/Congreso/Linea%20de%20tiempo/))
-
 ---
 
 <div align="center">
