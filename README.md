@@ -6,7 +6,7 @@
 
 **23–27 de noviembre de 2026**
 
-[Explorar la línea de tiempo]([[Linea%20de%20tiempo/index.html](https://weildor.github.io/Congreso/Linea%20de%20tiempo/)](https://weildor.github.io/Congreso/Linea%20de%20tiempo/))
+[Explorar la línea de tiempo](https://weildor.github.io/Congreso/Linea%20de%20tiempo/)
 
 </div>
 
